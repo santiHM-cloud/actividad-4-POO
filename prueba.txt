@@ -1,0 +1,4 @@
+Este es un archivo de prueba para el ejercicio 6.8.
+Se lee línea a línea con FileInputStream, InputStreamReader y BufferedReader.
+Programación Orientada a Objetos – Universidad Nacional de Colombia.
+Última línea del archivo.
